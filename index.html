@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Draft</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+    <h1>Welcome to My Page</h1>
+    <p>Swipe to browse songs, or use the arrows:</p>
+    <div class="slideshow" aria-label="Favorite songs">
+        <section class="slide" data-audio-id="myAudio">
+            <div class="fave-song">
+                <div class="box">
+                    <div class="song-controls">
+                        <button type="button" onclick="playSong('myAudio')" class="song-button" aria-label="Play or pause Have a Nice Day">▶</button>
+                        <button type="button" onclick="stopSong('myAudio')" class="song-button stop-button" aria-label="Stop Have a Nice Day">■</button>
+                    </div>
+                </div>
+            </div>
+            <p><strong>Bon Jovi - Have a Nice Day</strong></p>
+        </section>
+        <section class="slide" data-audio-id="crushAudio" hidden>
+            <div class="fave-song crush-song">
+                <div class="box">
+                    <div class="song-controls">
+                        <button type="button" onclick="playSong('crushAudio')" class="song-button" aria-label="Play or pause It's My Life">▶</button>
+                        <button type="button" onclick="stopSong('crushAudio')" class="song-button stop-button" aria-label="Stop It's My Life">■</button>
+                    </div>
+                </div>
+            </div>
+            <p><strong>Bon Jovi - It's My Life</strong></p>
+        </section>
+        <section class="slide" data-audio-id="thirdAudio" hidden>
+            <div class="fave-song third-song">
+                <div class="box">
+                    <div class="song-controls">
+                        <button type="button" onclick="playSong('thirdAudio')" class="song-button" aria-label="Play or pause third song">▶</button>
+                        <button type="button" onclick="stopSong('thirdAudio')" class="song-button stop-button" aria-label="Stop third song">■</button>
+                    </div>
+                </div>
+            </div>
+            <p><strong>Nirvana - On a Plain</strong></p>
+        </section>
+        <section class="slide" data-audio-id="fourthAudio" hidden>
+            <div class="fave-song new-jersey-song">
+                <div class="box">
+                    <div class="song-controls">
+                        <button type="button" onclick="playSong('fourthAudio')" class="song-button" aria-label="Play or pause Bad Medicine">▶</button>
+                        <button type="button" onclick="stopSong('fourthAudio')" class="song-button stop-button" aria-label="Stop Bad Medicine">■</button>
+                    </div>
+                </div>
+            </div>
+            <p><strong>Bon Jovi - Bad Medicine</strong></p>
+        </section>
+        <section class="slide" data-audio-id="fifthAudio" hidden>
+            <div class="fave-song slippery-song">
+                <div class="box">
+                    <div class="song-controls">
+                        <button type="button" onclick="playSong('fifthAudio')" class="song-button" aria-label="Play or pause You Give Love a Bad Name">▶</button>
+                        <button type="button" onclick="stopSong('fifthAudio')" class="song-button stop-button" aria-label="Stop You Give Love a Bad Name">■</button>
+                    </div>
+                </div>
+            </div>
+            <p><strong>Bon Jovi - You Give Love a Bad Name</strong></p>
+        </section>
+        <section class="slide" data-audio-id="sixthAudio" hidden>
+            <div class="fave-song new-jersey-song">
+                <div class="box">
+                    <div class="song-controls">
+                        <button type="button" onclick="playSong('sixthAudio')" class="song-button" aria-label="Play or pause Born to Be My Baby">▶</button>
+                        <button type="button" onclick="stopSong('sixthAudio')" class="song-button stop-button" aria-label="Stop Born to Be My Baby">■</button>
+                    </div>
+                </div>
+            </div>
+            <p><strong>Bon Jovi - Born to Be My Baby</strong></p>
+        </section>
+        <section class="slide" data-audio-id="seventhAudio" hidden>
+            <div class="fave-song third-song">
+                <div class="box">
+                    <div class="song-controls">
+                        <button type="button" onclick="playSong('seventhAudio')" class="song-button" aria-label="Play or pause Come As You Are">▶</button>
+                        <button type="button" onclick="stopSong('seventhAudio')" class="song-button stop-button" aria-label="Stop Come As You Are">■</button>
+                    </div>
+                </div>
+            </div>
+            <p><strong>Nirvana - Come As You Are</strong></p>
+        </section>
+        <section class="slide" data-audio-id="eighthAudio" hidden>
+            <div class="fave-song utero-song">
+                <div class="box">
+                    <div class="song-controls">
+                        <button type="button" onclick="playSong('eighthAudio')" class="song-button" aria-label="Play or pause Heart-Shaped Box">▶</button>
+                        <button type="button" onclick="stopSong('eighthAudio')" class="song-button stop-button" aria-label="Stop Heart-Shaped Box">■</button>
+                    </div>
+                </div>
+            </div>
+            <p><strong>Nirvana - Heart-Shaped Box</strong></p>
+        </section>
+        <section class="slide" data-audio-id="ninthAudio" hidden>
+            <div class="fave-song utero-song">
+                <div class="box">
+                    <div class="song-controls">
+                        <button type="button" onclick="playSong('ninthAudio')" class="song-button" aria-label="Play or pause Rape Me">▶</button>
+                        <button type="button" onclick="stopSong('ninthAudio')" class="song-button stop-button" aria-label="Stop Rape Me">■</button>
+                    </div>
+                </div>
+            </div>
+            <p><strong>Nirvana - Rape Me</strong></p>
+        </section>
+        <section class="slide" data-audio-id="tenthAudio" hidden>
+            <div class="fave-song new-jersey-song">
+                <div class="box">
+                    <div class="song-controls">
+                        <button type="button" onclick="playSong('tenthAudio')" class="song-button" aria-label="Play or pause I'll Be There For You">▶</button>
+                        <button type="button" onclick="stopSong('tenthAudio')" class="song-button stop-button" aria-label="Stop I'll Be There For You">■</button>
+                    </div>
+                </div>
+            </div>
+            <p><strong>Bon Jovi - I'll Be There For You</strong></p>
+        </section>
+    </div>
+    <div class="slideshow-controls" aria-label="Slideshow navigation">
+        <button type="button" class="slide-button" onclick="changeSlide(-1)" aria-label="Previous song">←</button>
+        <span id="slideStatus" aria-live="polite">1 / 10</span>
+        <button type="button" class="slide-button" onclick="changeSlide(1)" aria-label="Next song">→</button>
+    </div>
+    <audio id="myAudio" src="song.mp3" preload="none"></audio>
+    <audio id="crushAudio" src="01. It's My Life.mp3" preload="none"></audio>
+    <audio id="thirdAudio" src="11. On a Plain.mp3" preload="none"></audio>
+    <audio id="fourthAudio" src="02. Bad Medicine.mp3" preload="none"></audio>
+    <audio id="fifthAudio" src="02. You Give Love A Bad Name.mp3" preload="none"></audio>
+    <audio id="sixthAudio" src="03. Born To Be My Baby.mp3" preload="none"></audio>
+    <audio id="seventhAudio" src="03. Come As You Are.mp3" preload="none"></audio>
+    <audio id="eighthAudio" src="03. Heart-Shaped Box.mp3" preload="none"></audio>
+    <audio id="ninthAudio" src="04. Rape Me.mp3" preload="none"></audio>
+    <audio id="tenthAudio" src="10. I'll Be There For You.mp3" preload="none"></audio>
+    </main>
+    <script>
+        const slides = Array.from(document.querySelectorAll(".slide"));
+        const slideshow = document.querySelector(".slideshow");
+        let currentSlide = 0;
+        let touchStartX = null;
+        document.getElementById("slideStatus").textContent = `1 / ${slides.length}`;
+
+        function changeSlide(direction) {
+            const currentAudio = document.getElementById(slides[currentSlide].dataset.audioId);
+            currentAudio.pause();
+            currentAudio.currentTime = 0;
+
+            currentSlide = (currentSlide + direction + slides.length) % slides.length;
+            slides.forEach((slide, index) => {
+                slide.hidden = index !== currentSlide;
+            });
+            document.getElementById("slideStatus").textContent = `${currentSlide + 1} / ${slides.length}`;
+        }
+
+        slideshow.addEventListener("touchstart", (event) => {
+            if (event.changedTouches.length === 1) {
+                touchStartX = event.changedTouches[0].clientX;
+            }
+        }, { passive: true });
+
+        slideshow.addEventListener("touchend", (event) => {
+            if (touchStartX === null || event.changedTouches.length !== 1) {
+                return;
+            }
+
+            const swipeDistance = event.changedTouches[0].clientX - touchStartX;
+            touchStartX = null;
+            if (Math.abs(swipeDistance) >= 50) {
+                changeSlide(swipeDistance < 0 ? 1 : -1);
+            }
+        }, { passive: true });
+
+        slideshow.addEventListener("touchcancel", () => {
+            touchStartX = null;
+        }, { passive: true });
+
+        function playSong(audioId) {
+            const audio = document.getElementById(audioId);
+            if (audio.paused) {
+                audio.play();
+            } else {
+                audio.pause();
+            }
+        }
+
+        function stopSong(audioId) {
+            const audio = document.getElementById(audioId);
+            audio.pause();
+            audio.currentTime = 0;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 16px;
+    background-color: black;
+}
+
+main {
+    width: min(100%, 500px);
+    margin: 0 auto;
+    text-align: center;
+}
+
+h1 {
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: clamp(22px, 7vw, 32px);
+    margin: 12px 0;
+}
+
+p {
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: clamp(14px, 4vw, 16px);
+    line-height: 1.4;
+}
+
+.slide[hidden] {
+    display: none;
+}
+
+.fave-song {
+    position: relative;
+    width: min(300px, 88vw);
+    aspect-ratio: 1;
+    margin: 16px auto;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    background-image: url('Have a Nice Day.jpg');
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 0 10px white;
+}
+
+.crush-song {
+    background-image: url('Crush.jpg');
+}
+
+.third-song {
+    background-image: url('Front.jpg');
+}
+
+.new-jersey-song {
+    background-image: url('New Jersey.jpg');
+}
+
+.slippery-song {
+    background-image: url('Slippery When Wet.jpg');
+}
+
+.utero-song {
+    background-image: url('utero.jpg');
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.song-controls {
+    display: flex;
+    gap: 12px;
+}
+
+.song-button {
+    width: 68px;
+    height: 68px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgb(0 0 0 / 75%);
+    color: white;
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 2px 12px rgb(0 0 0 / 35%);
+    transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.stop-button {
+    font-size: 20px;
+}
+
+.song-button:hover {
+    transform: scale(1.08);
+    background-color: rgb(0 0 0 / 90%);
+}
+
+.play-hint {
+    padding: 6px 10px;
+    border-radius: 20px;
+    background-color: rgb(0 0 0 / 75%);
+    color: white;
+    font: 600 13px/1.2 Arial, sans-serif;
+    text-shadow: 0 1px 2px rgb(0 0 0 / 50%);
+}
+
+.song-button:focus-visible {
+    outline: 3px solid #ff2d55;
+    outline-offset: 4px;
+}
+
+.slideshow-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    margin: 12px auto;
+    color: white;
+    font: 600 16px Arial, sans-serif;
+}
+
+.slide-button {
+    display: grid;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    border: 1px solid rgb(255 255 255 / 35%);
+    border-radius: 50%;
+    background: linear-gradient(145deg, #303030, #101010);
+    color: white;
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgb(0 0 0 / 45%);
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+}
+
+.slide-button:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(145deg, #494949, #1a1a1a);
+    box-shadow: 0 7px 18px rgb(0 0 0 / 55%);
+}
+
+.slide-button:active {
+    transform: scale(0.94);
+}
+
+.slide-button:focus-visible {
+    outline: 3px solid #ff2d55;
+    outline-offset: 4px;
+}
+
+@media (max-width: 360px) {
+    body {
+        padding: 12px 8px;
+    }
+
+    .fave-song {
+        width: 100%;
+    }
+
+    .song-button {
+        width: 64px;
+        height: 64px;
+    }
+}
+
+@media (hover: none) and (pointer: coarse) {
+    .slideshow {
+        touch-action: pan-y;
+    }
+
+    .slide-button {
+        display: none;
+    }
+}
