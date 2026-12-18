@@ -35,6 +35,7 @@ p {
 
 .fave-song {
     position: relative;
+    overflow: hidden;
     width: min(300px, 88vw);
     aspect-ratio: 1;
     margin: 16px auto;
@@ -43,33 +44,22 @@ p {
     justify-content: center;
     align-items: center;
     border-radius: 8px;
-    background-image: url('Have A Nice Day.jpg');
     background-size: cover;
     background-position: center;
     box-shadow: 0 0 10px white;
 }
 
-.crush-song {
-    background-image: url('Crush.jpg');
-}
-
-.third-song {
-    background-image: url('Front.jpg');
-}
-
-.new-jersey-song {
-    background-image: url('New Jersey.jpg');
-}
-
-.slippery-song {
-    background-image: url('Slippery When Wet.jpg');
-}
-
-.utero-song {
-    background-image: url('utero.jpg');
+.cover-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .box {
+    position: relative;
+    z-index: 1;
     display: flex;
     flex-direction: column;
     align-items: center;

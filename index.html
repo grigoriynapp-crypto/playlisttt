@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,142 +8,220 @@
 </head>
 <body>
     <main>
-    <h1>Welcome to My Page</h1>
-    <p>Swipe to browse songs, or use the arrows:</p>
-    <div class="slideshow" aria-label="Favorite songs">
-        <section class="slide" data-audio-id="myAudio">
-            <div class="fave-song">
-                <div class="box">
-                    <div class="song-controls">
-                        <button type="button" onclick="playSong('myAudio')" class="song-button" aria-label="Play or pause Have a Nice Day">▶</button>
-                        <button type="button" onclick="stopSong('myAudio')" class="song-button stop-button" aria-label="Stop Have a Nice Day">■</button>
+        <h1>Добро пожаловать!</h1>
+        <p>Листай и слушай мой сборник любимых песен</p>
+
+        <div class="slideshow" aria-label="Favorite songs">
+            <section class="slide" data-audio-id="audio-1">
+                <div class="fave-song">
+                    <img class="cover-image" src="алоэ.jpg" alt="Обложка альбома Мумий Тролль">
+                    <div class="box">
+                        <div class="song-controls">
+                            <button type="button" class="song-button" data-action="toggle" aria-label="Play or pause Мумий Тролль — Невеста">▶</button>
+                            <button type="button" class="song-button stop-button" data-action="stop" aria-label="Stop Мумий Тролль — Невеста">■</button>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <p><strong>Bon Jovi - Have a Nice Day</strong></p>
-        </section>
-        <section class="slide" data-audio-id="crushAudio" hidden>
-            <div class="fave-song crush-song">
-                <div class="box">
-                    <div class="song-controls">
-                        <button type="button" onclick="playSong('crushAudio')" class="song-button" aria-label="Play or pause It's My Life">▶</button>
-                        <button type="button" onclick="stopSong('crushAudio')" class="song-button stop-button" aria-label="Stop It's My Life">■</button>
+                <p><strong>Мумий Тролль - Невеста</strong></p>
+            </section>
+            <section class="slide" data-audio-id="audio-2" hidden>
+                <div class="fave-song">
+                    <img class="cover-image" src="морская.jpg" alt="Обложка альбома Морская">
+                    <div class="box">
+                        <div class="song-controls">
+                            <button type="button" class="song-button" data-action="toggle" aria-label="Play or pause Мумий Тролль — Забавы">▶</button>
+                            <button type="button" class="song-button stop-button" data-action="stop" aria-label="Stop Мумий Тролль — Забавы">■</button>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <p><strong>Bon Jovi - It's My Life</strong></p>
-        </section>
-        <section class="slide" data-audio-id="thirdAudio" hidden>
-            <div class="fave-song third-song">
-                <div class="box">
-                    <div class="song-controls">
-                        <button type="button" onclick="playSong('thirdAudio')" class="song-button" aria-label="Play or pause third song">▶</button>
-                        <button type="button" onclick="stopSong('thirdAudio')" class="song-button stop-button" aria-label="Stop third song">■</button>
+                <p><strong>Мумий Тролль - Забавы</strong></p>
+            </section>
+            <section class="slide" data-audio-id="audio-3" hidden>
+                <div class="fave-song">
+                    <img class="cover-image" src="морская.jpg" alt="Обложка альбома Морская">
+                    <div class="box">
+                        <div class="song-controls">
+                            <button type="button" class="song-button" data-action="toggle" aria-label="Play or pause Мумий Тролль — Утекай">▶</button>
+                            <button type="button" class="song-button stop-button" data-action="stop" aria-label="Stop Мумий Тролль — Утекай">■</button>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <p><strong>Nirvana - On a Plain</strong></p>
-        </section>
-        <section class="slide" data-audio-id="fourthAudio" hidden>
-            <div class="fave-song new-jersey-song">
-                <div class="box">
-                    <div class="song-controls">
-                        <button type="button" onclick="playSong('fourthAudio')" class="song-button" aria-label="Play or pause Bad Medicine">▶</button>
-                        <button type="button" onclick="stopSong('fourthAudio')" class="song-button stop-button" aria-label="Stop Bad Medicine">■</button>
+                <p><strong>Мумий Тролль - Утекай</strong></p>
+            </section>
+            <section class="slide" data-audio-id="audio-4" hidden>
+                <div class="fave-song">
+                    <img class="cover-image" src="ШАМОРА.webp" alt="Обложка альбома Шамора">
+                    <div class="box">
+                        <div class="song-controls">
+                            <button type="button" class="song-button" data-action="toggle" aria-label="Play or pause Мумий Тролль — Инопланетный гость">▶</button>
+                            <button type="button" class="song-button stop-button" data-action="stop" aria-label="Stop Мумий Тролль — Инопланетный гость">■</button>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <p><strong>Bon Jovi - Bad Medicine</strong></p>
-        </section>
-        <section class="slide" data-audio-id="fifthAudio" hidden>
-            <div class="fave-song slippery-song">
-                <div class="box">
-                    <div class="song-controls">
-                        <button type="button" onclick="playSong('fifthAudio')" class="song-button" aria-label="Play or pause You Give Love a Bad Name">▶</button>
-                        <button type="button" onclick="stopSong('fifthAudio')" class="song-button stop-button" aria-label="Stop You Give Love a Bad Name">■</button>
+                <p><strong>Мумий Тролль - Инопланетный гость</strong></p>
+            </section>
+            <section class="slide" data-audio-id="audio-5" hidden>
+                <div class="fave-song">
+                    <img class="cover-image" src="Позорная_звезда.jpeg" alt="Обложка альбома Позорная звезда">
+                    <div class="box">
+                        <div class="song-controls">
+                            <button type="button" class="song-button" data-action="toggle" aria-label="Play or pause Агата Кристи — Позорная звезда">▶</button>
+                            <button type="button" class="song-button stop-button" data-action="stop" aria-label="Stop Агата Кристи — Позорная звезда">■</button>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <p><strong>Bon Jovi - You Give Love a Bad Name</strong></p>
-        </section>
-        <section class="slide" data-audio-id="sixthAudio" hidden>
-            <div class="fave-song new-jersey-song">
-                <div class="box">
-                    <div class="song-controls">
-                        <button type="button" onclick="playSong('sixthAudio')" class="song-button" aria-label="Play or pause Born to Be My Baby">▶</button>
-                        <button type="button" onclick="stopSong('sixthAudio')" class="song-button stop-button" aria-label="Stop Born to Be My Baby">■</button>
+                <p><strong>Агата Кристи - Позорная звезда</strong></p>
+            </section>
+            <section class="slide" data-audio-id="audio-6" hidden>
+                <div class="fave-song">
+                    <img class="cover-image" src="images (1).jpg" alt="Обложка к песне Весь этот бред">
+                    <div class="box">
+                        <div class="song-controls">
+                            <button type="button" class="song-button" data-action="toggle" aria-label="Play or pause Сплин — Весь этот бред">▶</button>
+                            <button type="button" class="song-button stop-button" data-action="stop" aria-label="Stop Сплин — Весь этот бред">■</button>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <p><strong>Bon Jovi - Born to Be My Baby</strong></p>
-        </section>
-        <section class="slide" data-audio-id="seventhAudio" hidden>
-            <div class="fave-song third-song">
-                <div class="box">
-                    <div class="song-controls">
-                        <button type="button" onclick="playSong('seventhAudio')" class="song-button" aria-label="Play or pause Come As You Are">▶</button>
-                        <button type="button" onclick="stopSong('seventhAudio')" class="song-button stop-button" aria-label="Stop Come As You Are">■</button>
+                <p><strong>Сплин - Весь этот бред</strong></p>
+            </section>
+            <section class="slide" data-audio-id="audio-7" hidden>
+                <div class="fave-song">
+                    <img class="cover-image" src="икра.jpg" alt="Обложка альбома Икра">
+                    <div class="box">
+                        <div class="song-controls">
+                            <button type="button" class="song-button" data-action="toggle" aria-label="Play or pause Мумий Тролль — Дельфины">▶</button>
+                            <button type="button" class="song-button stop-button" data-action="stop" aria-label="Stop Мумий Тролль — Дельфины">■</button>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <p><strong>Nirvana - Come As You Are</strong></p>
-        </section>
-        <section class="slide" data-audio-id="eighthAudio" hidden>
-            <div class="fave-song utero-song">
-                <div class="box">
-                    <div class="song-controls">
-                        <button type="button" onclick="playSong('eighthAudio')" class="song-button" aria-label="Play or pause Heart-Shaped Box">▶</button>
-                        <button type="button" onclick="stopSong('eighthAudio')" class="song-button stop-button" aria-label="Stop Heart-Shaped Box">■</button>
+                <p><strong>Мумий Тролль - Дельфины</strong></p>
+            </section>
+            <section class="slide" data-audio-id="audio-8" hidden>
+                <div class="fave-song">
+                    <img class="cover-image" src="14.webp" alt="Обложка альбома Четырнадцать недель тишины">
+                    <div class="box">
+                        <div class="song-controls">
+                            <button type="button" class="song-button" data-action="toggle" aria-label="Play or pause Земфира — Бесконечность">▶</button>
+                            <button type="button" class="song-button stop-button" data-action="stop" aria-label="Stop Земфира — Бесконечность">■</button>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <p><strong>Nirvana - Heart-Shaped Box</strong></p>
-        </section>
-        <section class="slide" data-audio-id="ninthAudio" hidden>
-            <div class="fave-song utero-song">
-                <div class="box">
-                    <div class="song-controls">
-                        <button type="button" onclick="playSong('ninthAudio')" class="song-button" aria-label="Play or pause Rape Me">▶</button>
-                        <button type="button" onclick="stopSong('ninthAudio')" class="song-button stop-button" aria-label="Stop Rape Me">■</button>
+                <p><strong>Земфира - Бесконечность</strong></p>
+            </section>
+            <section class="slide" data-audio-id="audio-9" hidden>
+                <div class="fave-song">
+                    <img class="cover-image" src="земфира.webp" alt="Обложка альбома Прости меня моя любовь">
+                    <div class="box">
+                        <div class="song-controls">
+                            <button type="button" class="song-button" data-action="toggle" aria-label="Play or pause Земфира — Ариведерчи">▶</button>
+                            <button type="button" class="song-button stop-button" data-action="stop" aria-label="Stop Земфира — Ариведерчи">■</button>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <p><strong>Nirvana - Rape Me</strong></p>
-        </section>
-        <section class="slide" data-audio-id="tenthAudio" hidden>
-            <div class="fave-song new-jersey-song">
-                <div class="box">
-                    <div class="song-controls">
-                        <button type="button" onclick="playSong('tenthAudio')" class="song-button" aria-label="Play or pause I'll Be There For You">▶</button>
-                        <button type="button" onclick="stopSong('tenthAudio')" class="song-button stop-button" aria-label="Stop I'll Be There For You">■</button>
+                <p><strong>Земфира - Ариведерчи</strong></p>
+            </section>
+            <section class="slide" data-audio-id="audio-10" hidden>
+                <div class="fave-song">
+                    <img class="cover-image" src="images.jpg" alt="Обложка альбома Прости меня моя любовь">
+                    <div class="box">
+                        <div class="song-controls">
+                            <button type="button" class="song-button" data-action="toggle" aria-label="Play or pause Земфира — Искала">▶</button>
+                            <button type="button" class="song-button stop-button" data-action="stop" aria-label="Stop Земфира — Искала">■</button>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <p><strong>Bon Jovi - I'll Be There For You</strong></p>
-        </section>
-    </div>
-    <div class="slideshow-controls" aria-label="Slideshow navigation">
-        <button type="button" class="slide-button" onclick="changeSlide(-1)" aria-label="Previous song">←</button>
-        <span id="slideStatus" aria-live="polite">1 / 10</span>
-        <button type="button" class="slide-button" onclick="changeSlide(1)" aria-label="Next song">→</button>
-    </div>
-    <audio id="myAudio" src="song.mp3" preload="none"></audio>
-    <audio id="crushAudio" src="01. It's My Life.mp3" preload="none"></audio>
-    <audio id="thirdAudio" src="11. On A Plain.mp3" preload="none"></audio>
-    <audio id="fourthAudio" src="02. Bad Medicine.mp3" preload="none"></audio>
-    <audio id="fifthAudio" src="02. You Give Love A Bad Name.mp3" preload="none"></audio>
-    <audio id="sixthAudio" src="03. Born To Be My Baby.mp3" preload="none"></audio>
-    <audio id="seventhAudio" src="03. Come As You Are.mp3" preload="none"></audio>
-    <audio id="eighthAudio" src="03. Heart-Shaped Box.mp3" preload="none"></audio>
-    <audio id="ninthAudio" src="04. Rape Me.mp3" preload="none"></audio>
-    <audio id="tenthAudio" src="10. I'll Be There For You.mp3" preload="none"></audio>
+                <p><strong>Земфира - Искала</strong></p>
+            </section>
+            <section class="slide" data-audio-id="audio-11" hidden>
+                <div class="fave-song">
+                    <img class="cover-image" src="мяу.webp" alt="Обложка Би-2">
+                    <div class="box">
+                        <div class="song-controls">
+                            <button type="button" class="song-button" data-action="toggle" aria-label="Play or pause Би-2 — Зажигать">▶</button>
+                            <button type="button" class="song-button stop-button" data-action="stop" aria-label="Stop Би-2 — Зажигать">■</button>
+                        </div>
+                    </div>
+                </div>
+                <p><strong>Би-2 - Зажигать</strong></p>
+            </section>
+            <section class="slide" data-audio-id="audio-12" hidden>
+                <div class="fave-song">
+                    <img class="cover-image" src="2000.jpg" alt="Обложка Би-2">
+                    <div class="box">
+                        <div class="song-controls">
+                            <button type="button" class="song-button" data-action="toggle" aria-label="Play or pause Би-2 — Мой друг">▶</button>
+                            <button type="button" class="song-button stop-button" data-action="stop" aria-label="Stop Би-2 — Мой друг">■</button>
+                        </div>
+                    </div>
+                </div>
+                <p><strong>Би-2 - Мой друг</strong></p>
+            </section>
+            <section class="slide" data-audio-id="audio-13" hidden>
+                <div class="fave-song">
+                    <img class="cover-image" src="мяу.webp" alt="Обложка Би-2">
+                    <div class="box">
+                        <div class="song-controls">
+                            <button type="button" class="song-button" data-action="toggle" aria-label="Play or pause Би-2 — Мой рок-н-ролл">▶</button>
+                            <button type="button" class="song-button stop-button" data-action="stop" aria-label="Stop Би-2 — Мой рок-н-ролл">■</button>
+                        </div>
+                    </div>
+                </div>
+                <p><strong>Би-2 - Мой рок-н-ролл</strong></p>
+            </section>
+            <section class="slide" data-audio-id="audio-14" hidden>
+                <div class="fave-song">
+                    <img class="cover-image" src="images.jpg" alt="Обложка альбома Прости меня моя любовь">
+                    <div class="box">
+                        <div class="song-controls">
+                            <button type="button" class="song-button" data-action="toggle" aria-label="Play or pause Земфира — П.М.М.Л.">▶</button>
+                            <button type="button" class="song-button stop-button" data-action="stop" aria-label="Stop Земфира — П.М.М.Л.">■</button>
+                        </div>
+                    </div>
+                </div>
+                <p><strong>Земфира - П.М.М.Л.</strong></p>
+            </section>
+            <section class="slide" data-audio-id="audio-15" hidden>
+                <div class="fave-song">
+                    <img class="cover-image" src="2000.jpg" alt="Обложка Би-2">
+                    <div class="box">
+                        <div class="song-controls">
+                            <button type="button" class="song-button" data-action="toggle" aria-label="Play or pause Би-2 — Серебро">▶</button>
+                            <button type="button" class="song-button stop-button" data-action="stop" aria-label="Stop Би-2 — Серебро">■</button>
+                        </div>
+                    </div>
+                </div>
+                <p><strong>Би-2 - Серебро</strong></p>
+            </section>
+        </div>
+
+        <div class="slideshow-controls" aria-label="Slideshow navigation">
+            <button type="button" class="slide-button" data-direction="-1" aria-label="Previous song">←</button>
+            <span id="slideStatus" aria-live="polite">1 / 15</span>
+            <button type="button" class="slide-button" data-direction="1" aria-label="Next song">→</button>
+        </div>
+
+        <audio id="audio-1" src="mumijj-troll-nevesta.mp3" preload="none"></audio>
+        <audio id="audio-2" src="mumijj-troll-zabavy.mp3" preload="none"></audio>
+        <audio id="audio-3" src="Мумий Тролль - Утекай (hitmo.net).mp3" preload="none"></audio>
+        <audio id="audio-4" src="Мумий Тролль - Инопланетный гость (hitmo.net).mp3" preload="none"></audio>
+        <audio id="audio-5" src="Агата Кристи - Позорная звезда (hitmo.net).mp3" preload="none"></audio>
+        <audio id="audio-6" src="Сплин - Весь этот бред (hitmo.net).mp3" preload="none"></audio>
+        <audio id="audio-7" src="Мумий Тролль - Дельфины (hitmo.net).mp3" preload="none"></audio>
+        <audio id="audio-8" src="zemfira-beskonechnost.mp3" preload="none"></audio>
+        <audio id="audio-9" src="zemfira-arivederchi.mp3" preload="none"></audio>
+        <audio id="audio-10" src="zemfira-iskala.mp3" preload="none"></audio>
+        <audio id="audio-11" src="03 Зажигать.mp3" preload="none"></audio>
+        <audio id="audio-12" src="bi-2-mojj-drug.mp3" preload="none"></audio>
+        <audio id="audio-13" src="05 Мой рок-н-ролл.mp3" preload="none"></audio>
+        <audio id="audio-14" src="Земфира - П.М.М.Л. (hitmo.net).mp3" preload="none"></audio>
+        <audio id="audio-15" src="Би-2 - Серебро (hitmo.net).mp3" preload="none"></audio>
     </main>
     <script>
         const slides = Array.from(document.querySelectorAll(".slide"));
         const slideshow = document.querySelector(".slideshow");
+        const slideStatus = document.getElementById("slideStatus");
         let currentSlide = 0;
         let touchStartX = null;
-        document.getElementById("slideStatus").textContent = `1 / ${slides.length}`;
 
         function changeSlide(direction) {
             const currentAudio = document.getElementById(slides[currentSlide].dataset.audioId);
@@ -154,8 +232,32 @@
             slides.forEach((slide, index) => {
                 slide.hidden = index !== currentSlide;
             });
-            document.getElementById("slideStatus").textContent = `${currentSlide + 1} / ${slides.length}`;
+            slideStatus.textContent = `${currentSlide + 1} / ${slides.length}`;
         }
+
+        document.querySelector(".slideshow-controls").addEventListener("click", (event) => {
+            const button = event.target.closest("button[data-direction]");
+            if (button) {
+                changeSlide(Number(button.dataset.direction));
+            }
+        });
+
+        slideshow.addEventListener("click", (event) => {
+            const button = event.target.closest("button[data-action]");
+            if (!button) {
+                return;
+            }
+
+            const audio = document.getElementById(button.closest(".slide").dataset.audioId);
+            if (button.dataset.action === "stop") {
+                audio.pause();
+                audio.currentTime = 0;
+            } else if (audio.paused) {
+                audio.play();
+            } else {
+                audio.pause();
+            }
+        });
 
         slideshow.addEventListener("touchstart", (event) => {
             if (event.changedTouches.length === 1) {
@@ -178,21 +280,6 @@
         slideshow.addEventListener("touchcancel", () => {
             touchStartX = null;
         }, { passive: true });
-
-        function playSong(audioId) {
-            const audio = document.getElementById(audioId);
-            if (audio.paused) {
-                audio.play();
-            } else {
-                audio.pause();
-            }
-        }
-
-        function stopSong(audioId) {
-            const audio = document.getElementById(audioId);
-            audio.pause();
-            audio.currentTime = 0;
-        }
     </script>
 </body>
 </html>
